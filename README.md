@@ -155,10 +155,30 @@ To implement CRUD operations using Flask and SQL.
    │   History   │
    └─────────────┘
 
+Future Enhancements
 
-👨‍💻 Author
+The project can be further enhanced by implementing:
+
+🔑 Role-based authentication for Admin, Doctor, and Receptionist
+📊 Advanced dashboard analytics
+📧 Appointment email notifications
+💊 Pharmacy management
+🧪 Laboratory management
+💳 Billing and payment management
+📄 Medical report generation
+🔒 Improved security
+☁️ Cloud database deployment
+📱 Improved mobile responsiveness
+👨‍⚕️ Dedicated doctor dashboard
+
+Author
 
 Madhav M Binu
 
 B.Tech Computer Science and Engineering
 Specialization: Artificial Intelligence & Machine Learning
+
+📄 License
+
+This project was developed for educational and academic purposes.
+
